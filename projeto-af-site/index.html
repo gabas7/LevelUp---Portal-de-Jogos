@@ -1,13 +1,276 @@
+<!--
+AF - Avaliação Final - Linguagens de Programação
+Tema do Projeto: LevelUp - Portal de Jogos
+Aluno 1: Pedro Perassi Menck - RA: 251947
+Aluno 2: Gabriel Henrique de Souza - RA: 252251
+Professor: Abimael de Oliveira
+Data de entrega: 07/06
+-->
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>LevelUp Portal - Home</title>
+    
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Exo+2:wght@300;400;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="./css/style.css">
 </head>
 <body>
-    <h1>Projeto LevelUp Portal</h1>
+
+    <header>
+      <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="menuPrincipal" >
+            <div class="container">
+                <a class="navbar-brand" href="index.html">
+                    <span class="brand-icon">🎮</span> LevelUp<span class="brand-accent">Portal</span>
+                </a>
+
+              <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Abrir menu">
+                    <span class="navbar-toggler-icon"></span>
+              </button>
+
+                <div class="collapse navbar-collapse" id="navMenu">
+                    <ul class="navbar-nav ms-auto gap-2">
+                        <li class="nav-item">
+                            <a class="nav-link  active" href="index.html">Home</a>
+                        </li>
+                          <li class="nav-item">
+                            <a class="nav-link" href="galeria.html">Galeria</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contato.html">Contato</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="hero" id="inicio">
+            <div id="carouselHome" class="carousel slide" data-bs-ride="carousel" data-bs-interval="4000">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carouselHome" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#carouselHome" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                    <button type="button" data-bs-target="#carouselHome" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                </div>
+
+                <div class="carousel-inner"  >
+                    <div class="carousel-item active">
+                        <div class="carousel-bg slide-bg-1">
+                            <div class="carousel-overlay"></div>
+                        </div>
+                        <div class="carousel-caption carousel-caption-custom">
+                            <span class="badge-destaque">🔥 LANÇAMENTO</span>
+                            <h2 class="titulo-gradiente">Cyberpunk 2077</h2>
+                            <p>O futuro distópico de Night City espera por você. Missões, hacking e escolhas que moldam o destino.</p>
+                            <a href="galeria.html" class="btn btn-glow">Ver na Galeria</a>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <div class="carousel-bg slide-bg-2">
+                            <div class="carousel-overlay"></div>
+                        </div>
+                        <div class="carousel-caption carousel-caption-custom">
+                            <span class="badge-destaque">⚡ DESTAQUE</span>
+                            <h2 class="titulo-gradiente">Elden Ring</h2>
+                            <p>Um mundo vasto e brutal aguarda os mais corajosos. Explore as Terras Intermédias.</p>
+                            <a href="galeria.html" class="btn btn-glow">Ver na Galeria</a>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <div class="carousel-bg slide-bg-3">
+                            <div class="carousel-overlay"></div>
+                        </div>
+                        <div class="carousel-caption carousel-caption-custom">
+                            <span class="badge-destaque">🏆 PREMIADO</span>
+                            <h2 class="titulo-gradiente">God of War</h2>
+                            <p>Kratos e Atreus enfrentam os deuses nórdicos em uma jornada épica de pai e filho.</p>
+                            <a href="galeria.html" class="btn btn-glow">Ver na Galeria</a>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselHome" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Anterior</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselHome" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Próximo</span>
+                </button>
+            </div>
+        </section>
+
+
+        <section class="apresentacao animado" id="sobre">
+          <div class="container text-center">
+                <span class="secao-label">// SOBRE NÓS</span>
+                <h2 class="secao-titulo">O seu universo gamer em um só lugar</h2>
+                <p class="secao-desc">
+                    O <b>LevelUp Portal</b> é o destino definitivo para quem vive e respira games. 
+                    Aqui você encontra análises aprofundadas, os últimos lançamentos, novidades do mundo gamer 
+                    e uma comunidade apaixonada por jogos de todos os estilos e plataformas.
+                </p>
+
+                <div class="stats-area">
+                    <div class="stat-item">
+                        <span class="stat-num">+500</span>
+                        <span class="stat-label">Jogos Catalogados</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-num">+120k</span>
+                        <span class="stat-label">Jogadores na Comunidade</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-num">+200</span>
+                        <span class="stat-label">Análises Publicadas</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-num">24/7</span>
+                        <span class="stat-label">Suporte Online</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="destaques" id="destaques">
+            <div class="container">
+                <span class="secao-label">// DESTAQUES</span>
+                <h2 class="secao-titulo">Top jogos do momento</h2>
+
+                <div class="area-destaques">
+
+                    <article class="card-destaque card-personalizado">
+                        <div class="card-img-wrap">
+                            <div class="card-img-placeholder img-cp2077"></div>
+                            <span class="card-badge">RPG</span>
+                        </div>
+                        <div class="card-body-custom">
+                            <div class="card-rating">⭐⭐⭐⭐⭐</div>
+                            <h3>Cyberpunk 2077</h3>
+                            <p>Ação e RPG em mundo aberto ambientado num futuro distópico. Gráficos e narrativa de alto nível.</p>
+                            <div class="card-meta">
+                                <span>🖥️ PC / PS5 / Xbox</span>
+                                <span class="card-score">9.2</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="card-destaque card-personalizado">
+                        <div class="card-img-wrap">
+                            <div class="card-img-placeholder img-elden"></div>
+                            <span class="card-badge">Souls-like</span>
+                        </div>
+                        <div class="card-body-custom">
+                            <div class="card-rating">⭐⭐⭐⭐⭐</div>
+                            <h3>Elden Ring</h3>
+                            <p>Vencedor do GOTY 2022. Mundo aberto brutal, criado por Hidetaka Miyazaki e George R.R. Martin.</p>
+                            <div class="card-meta">
+                                <span>🖥️ PC / PS5 / Xbox</span>
+                                <span class="card-score">9.8</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="card-destaque card-personalizado">
+                        <div class="card-img-wrap">
+                            <div class="card-img-placeholder img-gow"></div>
+                            <span class="card-badge">Ação</span>
+                        </div>
+                        <div class="card-body-custom">
+                            <div class="card-rating">⭐⭐⭐⭐⭐</div>
+                            <h3>God of War: Ragnarök</h3>
+                            <p>O épico retorno de Kratos. Combate visceral, narrativa emocionante e visual deslumbrante.</p>
+                            <div class="card-meta">
+                                <span>🎮 PS4 / PS5</span>
+                                <span class="card-score">9.7</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="card-destaque card-personalizado">
+                        <div class="card-img-wrap">
+                            <div class="card-img-placeholder img-zelda"></div>
+                            <span class="card-badge">Aventura</span>
+                        </div>
+                        <div class="card-body-custom">
+                            <div class="card-rating">⭐⭐⭐⭐⭐</div>
+                            <h3>Zelda: Tears of the Kingdom</h3>
+                            <p>A sequência épica de Breath of the Wild. Liberdade criativa e exploração sem limites.</p>
+                            <div class="card-meta">
+                                <span>🎮 Nintendo Switch</span>
+                                <span class="card-score">9.9</span>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="chamada-galeria">
+            <div class="container">
+                <div class="chamada-inner">
+                    <div class="chamada-texto">
+                        <span class="secao-label">// GALERIA</span>
+                        <h2>Novidades & Lançamentos</h2>
+                        <p>Confira nossa galeria completa com os últimos lançamentos, análises e categorias do mundo gamer.</p>
+                        <a href="galeria.html" class="btn btn-glow">Explorar Galeria</a>
+                    </div>
+                    <div class="chamada-icone">🕹️</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="chamada-contato">
+            <div class="container text-center">
+                <span class="secao-label">// FALE CONOSCO</span>
+                <h2 class="secao-titulo">Tem alguma dúvida ou sugestão?</h2>
+                <p class="secao-desc">Nossa equipe está sempre pronta para ajudar. Entre em contato e faça parte da nossa comunidade!</p>
+                <a href="contato.html" class="btn btn-glow">Entrar em Contato</a>
+            </div>
+        </section>
+
+    </main>
+
+  <footer class="rodape">
+        <div class="container">
+            <div class="rodape-top">
+               <div class="rodape-brand">
+                    <span class="brand-icon">🎮</span> LevelUp<span class="brand-accent">Portal</span>
+                    <p>O seu portal gamer definitivo.</p>
+                </div>
+                <div class="rodape-nav">
+                    <strong>Navegação</strong>
+                    <a href="index.html">Home</a>
+                    <a href="galeria.html">Galeria</a>
+                    <a href="contato.html">Contato</a>
+                </div>
+                <div class="rodape-social">
+                    <strong>Redes Sociais</strong>
+                    <a href="#">📺 YouTube</a>
+                    <a href="#">🐦 Twitter/X</a>
+                    <a href="#">📸 Instagram</a>
+                    <a href="#">💬 Discord</a>
+                </div>
+            </div>
+            <hr class="rodape-hr">
+            <div class="rodape-bottom">
+                <p>AF - Avaliação Final | Linguagens de Programação | Prof. Abimael de Oliveira</p>
+                <p>Aluno 1: Pedro Perassi Menck — RA: 251947 &nbsp;|&nbsp; Aluno 2: Gabriel Henrique de Souza — RA: 252251</p>
+                <p>© 2026 LevelUp Portal — Projeto acadêmico sem fins comerciais.</p>
+            </div>
+        </div>
+    </footer>
+
+    <button id="btnTopo" class="btn-topo" aria-label="Voltar ao topo">↑</button>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="./js/script.js"></script>
 </body>
 </html>
